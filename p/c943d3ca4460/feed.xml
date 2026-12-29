@@ -7,7 +7,7 @@
     <description>A daily morning science briefing for Ian, drawn from high-provenance free sources: Quanta Magazine, Nature Briefing, Science News, Works in Progress, Undark and Asterisk.</description>
     <language>en-gb</language>
     <copyright>Personal briefing</copyright>
-    <lastBuildDate>Mon, 28 Dec 2026 15:22:07 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 08:57:37 +0000</lastBuildDate>
     <itunes:author>Science News</itunes:author>
     <itunes:summary>A daily morning science briefing for Ian, drawn from high-provenance free sources.</itunes:summary>
     <itunes:type>episodic</itunes:type>
@@ -23,6 +23,19 @@
     <itunes:owner>
       <itunes:name>Science News</itunes:name>
     </itunes:owner>
+    <item>
+      <title>Tuesday 29 Dec 2026 — Pigeon Alerts, Zombie Ants, Medical Chatbots &amp; US Energy</title>
+      <itunes:title>Tuesday 29 Dec 2026 — Pigeon Alerts, Zombie Ants, Medical Chatbots &amp; US Energy</itunes:title>
+      <description>Tuesday 29 December 2026. Seven stories: 1. Pigeons in mo-cap gear show how attention spreads predator alerts (Ars Technica) https://arstechnica.com/science/2026/12/pigeons-in-mo-cap-gear-show-how-attention-spreads-predator-alerts/; 2. Why zombie-ant corpses linger longer (Ars Technica) https://arstechnica.com/science/2026/12/why-zombie-ant-corpses-linger-longer/; 3. AI chatbots abandon safe medical advice when facing patient resistance (EurekAlert!, via Hacker News) https://www.eurekalert.org/news-releases/1156917; 4. In 2026, AI agents got better at doing tasks. What comes next? (Science News) https://www.sciencenews.org/article/ai-agents-2026-tasks-future-prediction; 5. Frontier AI performance arrives in laptop-sized open models approximately 11 months later (Epoch AI, via Hacker News) https://epoch.ai/data-insights/laptop-open-models-eci-gap; 6. Trump's attempts to prop up coal aren't working (Ars Technica) https://arstechnica.com/science/2026/12/trumps-attempts-to-prop-up-coal-arent-working/; 7. Big scientific publisher down for five days due to cybersecurity incident (Ars Technica) https://arstechnica.com/science/2026/12/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident/.</description>
+      <content:encoded><![CDATA[<p>Tuesday 29 December 2026. Seven stories from Ars Technica, Science News and Hacker News.</p><ol><li><a href="https://arstechnica.com/science/2026/12/pigeons-in-mo-cap-gear-show-how-attention-spreads-predator-alerts/">Pigeons in mo-cap gear show how attention spreads predator alerts</a> (Ars Technica)</li><li><a href="https://arstechnica.com/science/2026/12/why-zombie-ant-corpses-linger-longer/">Why zombie-ant corpses linger longer</a> (Ars Technica)</li><li><a href="https://www.eurekalert.org/news-releases/1156917">AI chatbots abandon safe medical advice when facing patient resistance</a> (EurekAlert!, via Hacker News)</li><li><a href="https://www.sciencenews.org/article/ai-agents-2026-tasks-future-prediction">In 2026, AI agents got better at doing tasks. What comes next?</a> (Science News)</li><li><a href="https://epoch.ai/data-insights/laptop-open-models-eci-gap">Frontier AI performance arrives in laptop-sized open models approximately 11 months later</a> (Epoch AI, via Hacker News)</li><li><a href="https://arstechnica.com/science/2026/12/trumps-attempts-to-prop-up-coal-arent-working/">Trump's attempts to prop up coal aren't working</a> (Ars Technica)</li><li><a href="https://arstechnica.com/science/2026/12/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident/">Big scientific publisher down for five days due to cybersecurity incident</a> (Ars Technica)</li></ol>]]></content:encoded>
+      <itunes:summary>Tuesday 29 December 2026. Seven stories: 1. Pigeons in mo-cap gear show how attention spreads predator alerts (Ars Technica) https://arstechnica.com/science/2026/12/pigeons-in-mo-cap-gear-show-how-attention-spreads-predator-alerts/; 2. Why zombie-ant corpses linger longer (Ars Technica) https://arstechnica.com/science/2026/12/why-zombie-ant-corpses-linger-longer/; 3. AI chatbots abandon safe medical advice when facing patient resistance (EurekAlert!, via Hacker News) https://www.eurekalert.org/news-releases/1156917; 4. In 2026, AI agents got better at doing tasks. What comes next? (Science News) https://www.sciencenews.org/article/ai-agents-2026-tasks-future-prediction; 5. Frontier AI performance arrives in laptop-sized open models approximately 11 months later (Epoch AI, via Hacker News) https://epoch.ai/data-insights/laptop-open-models-eci-gap; 6. Trump's attempts to prop up coal aren't working (Ars Technica) https://arstechnica.com/science/2026/12/trumps-attempts-to-prop-up-coal-arent-working/; 7. Big scientific publisher down for five days due to cybersecurity incident (Ars Technica) https://arstechnica.com/science/2026/12/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident/.</itunes:summary>
+      <enclosure url="https://12ian34.github.io/science-briefing-feed/p/c943d3ca4460/episodes/2026-12-29.mp3" length="9727702" type="audio/mpeg"/>
+      <guid isPermaLink="false">ians-science-briefing-2026-12-29</guid>
+      <pubDate>Tue, 29 Dec 2026 08:57:37 +0000</pubDate>
+      <itunes:duration>10:08</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Monday 28 Dec 2026 — AI Math, KRAS Pancreatic Cancer, Brain Plastics &amp; Green Belts</title>
       <itunes:title>Monday 28 Dec 2026 — AI Math, KRAS Pancreatic Cancer, Brain Plastics &amp; Green Belts</itunes:title>
