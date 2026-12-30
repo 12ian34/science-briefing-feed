@@ -7,7 +7,7 @@
     <description>A daily morning science briefing for Ian, drawn from high-provenance free sources: Quanta Magazine, Nature Briefing, Science News, Works in Progress, Undark and Asterisk.</description>
     <language>en-gb</language>
     <copyright>Personal briefing</copyright>
-    <lastBuildDate>Tue, 29 Dec 2026 08:57:37 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 08:54:09 +0000</lastBuildDate>
     <itunes:author>Science News</itunes:author>
     <itunes:summary>A daily morning science briefing for Ian, drawn from high-provenance free sources.</itunes:summary>
     <itunes:type>episodic</itunes:type>
@@ -23,6 +23,19 @@
     <itunes:owner>
       <itunes:name>Science News</itunes:name>
     </itunes:owner>
+    <item>
+      <title>Wednesday 30 Dec 2026 — Dwarf Planet, Antidepressant Politics, Egg-Saving Gel &amp; Shooting at Venus</title>
+      <itunes:title>Wednesday 30 Dec 2026 — Dwarf Planet, Antidepressant Politics, Egg-Saving Gel &amp; Shooting at Venus</itunes:title>
+      <description>Wednesday 30 December 2026. Five stories: 1. These 2026 findings are preliminary, but could have huge impacts (Science News) https://www.sciencenews.org/article/2026-big-if-true-preliminary-findings; 2. Politics overrules personal experience: partisanship and antidepressants (Ars Technica) https://arstechnica.com/science/2026/12/rfk-jr-may-have-exacerbated-partisan-polarization-on-antidepressants/; 3. Eggs survive 13-meter drop thanks to sponge soaked in hydrogel (Ars Technica) https://arstechnica.com/science/2026/12/eggs-survive-13-meter-drop-thanks-to-sponge-soaked-in-hydrogel/; 4. Those times the U.S. military tried to shoot down the planet Venus (Texas State University, via Hacker News) https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html; 5. My ten favorite Works in Progress essays from 2026 (Works in Progress) https://www.worksinprogress.news/p/ten-favorites-from-2026.</description>
+      <content:encoded><![CDATA[<p>Wednesday 30 December 2026. Five stories from Science News, Ars Technica, Works in Progress and Hacker News.</p><ol><li><a href="https://www.sciencenews.org/article/2026-big-if-true-preliminary-findings">These 2026 findings are preliminary, but could have huge impacts</a> (Science News)</li><li><a href="https://arstechnica.com/science/2026/12/rfk-jr-may-have-exacerbated-partisan-polarization-on-antidepressants/">Politics overrules personal experience: partisanship and antidepressants</a> (Ars Technica)</li><li><a href="https://arstechnica.com/science/2026/12/eggs-survive-13-meter-drop-thanks-to-sponge-soaked-in-hydrogel/">Eggs survive 13-meter drop thanks to sponge soaked in hydrogel</a> (Ars Technica)</li><li><a href="https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html">Those times the U.S. military tried to shoot down the planet Venus</a> (Texas State University, via Hacker News)</li><li><a href="https://www.worksinprogress.news/p/ten-favorites-from-2026">My ten favorite Works in Progress essays from 2026</a> (Works in Progress)</li></ol>]]></content:encoded>
+      <itunes:summary>Wednesday 30 December 2026. Five stories: 1. These 2026 findings are preliminary, but could have huge impacts (Science News) https://www.sciencenews.org/article/2026-big-if-true-preliminary-findings; 2. Politics overrules personal experience: partisanship and antidepressants (Ars Technica) https://arstechnica.com/science/2026/12/rfk-jr-may-have-exacerbated-partisan-polarization-on-antidepressants/; 3. Eggs survive 13-meter drop thanks to sponge soaked in hydrogel (Ars Technica) https://arstechnica.com/science/2026/12/eggs-survive-13-meter-drop-thanks-to-sponge-soaked-in-hydrogel/; 4. Those times the U.S. military tried to shoot down the planet Venus (Texas State University, via Hacker News) https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html; 5. My ten favorite Works in Progress essays from 2026 (Works in Progress) https://www.worksinprogress.news/p/ten-favorites-from-2026.</itunes:summary>
+      <enclosure url="https://12ian34.github.io/science-briefing-feed/p/c943d3ca4460/episodes/2026-12-30.mp3" length="9718803" type="audio/mpeg"/>
+      <guid isPermaLink="false">ians-science-briefing-2026-12-30</guid>
+      <pubDate>Wed, 30 Dec 2026 08:54:09 +0000</pubDate>
+      <itunes:duration>10:07</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Tuesday 29 Dec 2026 — Pigeon Alerts, Zombie Ants, Medical Chatbots &amp; US Energy</title>
       <itunes:title>Tuesday 29 Dec 2026 — Pigeon Alerts, Zombie Ants, Medical Chatbots &amp; US Energy</itunes:title>
