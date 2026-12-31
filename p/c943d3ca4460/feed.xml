@@ -7,7 +7,7 @@
     <description>A daily morning science briefing for Ian, drawn from high-provenance free sources: Quanta Magazine, Nature Briefing, Science News, Works in Progress, Undark and Asterisk.</description>
     <language>en-gb</language>
     <copyright>Personal briefing</copyright>
-    <lastBuildDate>Wed, 30 Dec 2026 08:54:09 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 08:56:00 +0000</lastBuildDate>
     <itunes:author>Science News</itunes:author>
     <itunes:summary>A daily morning science briefing for Ian, drawn from high-provenance free sources.</itunes:summary>
     <itunes:type>episodic</itunes:type>
@@ -23,6 +23,19 @@
     <itunes:owner>
       <itunes:name>Science News</itunes:name>
     </itunes:owner>
+    <item>
+      <title>Thursday 31 Dec 2026 — The Spinal Tap Curse, Fossils of 2026, Four Science Policies &amp; AI-Proved Compilers</title>
+      <itunes:title>Thursday 31 Dec 2026 — The Spinal Tap Curse, Fossils of 2026, Four Science Policies &amp; AI-Proved Compilers</itunes:title>
+      <description>Thursday 31 December 2026. Six stories: 1. Do drummers face higher death risk? An analysis of the Spinal Tap curse (Ars Technica) https://arstechnica.com/science/2026/12/do-drummers-face-higher-death-risk-an-analysis-of-the-spinal-tap-curse/; 2. This year’s fossil finds make us glad we’re living in 2026 (Science News) https://www.sciencenews.org/article/2026-fossil-finds-artifacts-digs; 3. The Trump Administration doesn’t have a science policy; it has four (Ars Technica) https://arstechnica.com/science/2026/12/the-trump-administration-doesnt-have-a-science-policy-it-has-four/; 4. A fast, formally verified, and trustworthy Wasm compiler (arXiv, via Hacker News) https://arxiv.org/abs/2612.42643; 5. When Models Prefer What Humans Strongly Reject: Revision in Open-Ended Domains (arXiv, via Hacker News) https://arxiv.org/abs/2612.40127; 6. Book Review: The Intertwined Evolution of Life and the Earth (Undark) https://undark.org/2026/12/28/book-review-the-intertwined-evolution-of-life-and-the-earth/.</description>
+      <content:encoded><![CDATA[<p>Thursday 31 December 2026. Six stories from Ars Technica, Science News, Undark and research shared on Hacker News.</p><ol><li><a href="https://arstechnica.com/science/2026/12/do-drummers-face-higher-death-risk-an-analysis-of-the-spinal-tap-curse/">Do drummers face higher death risk? An analysis of the Spinal Tap curse</a> (Ars Technica)</li><li><a href="https://www.sciencenews.org/article/2026-fossil-finds-artifacts-digs">This year’s fossil finds make us glad we’re living in 2026</a> (Science News)</li><li><a href="https://arstechnica.com/science/2026/12/the-trump-administration-doesnt-have-a-science-policy-it-has-four/">The Trump Administration doesn’t have a science policy; it has four</a> (Ars Technica)</li><li><a href="https://arxiv.org/abs/2612.42643">A fast, formally verified, and trustworthy Wasm compiler</a> (arXiv, via Hacker News)</li><li><a href="https://arxiv.org/abs/2612.40127">When Models Prefer What Humans Strongly Reject: Revision in Open-Ended Domains</a> (arXiv, via Hacker News)</li><li><a href="https://undark.org/2026/12/28/book-review-the-intertwined-evolution-of-life-and-the-earth/">Book Review: The Intertwined Evolution of Life and the Earth</a> (Undark)</li></ol>]]></content:encoded>
+      <itunes:summary>Thursday 31 December 2026. Six stories: 1. Do drummers face higher death risk? An analysis of the Spinal Tap curse (Ars Technica) https://arstechnica.com/science/2026/12/do-drummers-face-higher-death-risk-an-analysis-of-the-spinal-tap-curse/; 2. This year’s fossil finds make us glad we’re living in 2026 (Science News) https://www.sciencenews.org/article/2026-fossil-finds-artifacts-digs; 3. The Trump Administration doesn’t have a science policy; it has four (Ars Technica) https://arstechnica.com/science/2026/12/the-trump-administration-doesnt-have-a-science-policy-it-has-four/; 4. A fast, formally verified, and trustworthy Wasm compiler (arXiv, via Hacker News) https://arxiv.org/abs/2612.42643; 5. When Models Prefer What Humans Strongly Reject: Revision in Open-Ended Domains (arXiv, via Hacker News) https://arxiv.org/abs/2612.40127; 6. Book Review: The Intertwined Evolution of Life and the Earth (Undark) https://undark.org/2026/12/28/book-review-the-intertwined-evolution-of-life-and-the-earth/.</itunes:summary>
+      <enclosure url="https://12ian34.github.io/science-briefing-feed/p/c943d3ca4460/episodes/2026-12-31.mp3" length="10219145" type="audio/mpeg"/>
+      <guid isPermaLink="false">ians-science-briefing-2026-12-31</guid>
+      <pubDate>Thu, 31 Dec 2026 08:56:00 +0000</pubDate>
+      <itunes:duration>10:39</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Wednesday 30 Dec 2026 — Dwarf Planet, Antidepressant Politics, Egg-Saving Gel &amp; Shooting at Venus</title>
       <itunes:title>Wednesday 30 Dec 2026 — Dwarf Planet, Antidepressant Politics, Egg-Saving Gel &amp; Shooting at Venus</itunes:title>
