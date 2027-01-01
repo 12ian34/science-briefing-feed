@@ -7,7 +7,7 @@
     <description>A daily morning science briefing for Ian, drawn from high-provenance free sources: Quanta Magazine, Nature Briefing, Science News, Works in Progress, Undark and Asterisk.</description>
     <language>en-gb</language>
     <copyright>Personal briefing</copyright>
-    <lastBuildDate>Thu, 31 Dec 2026 08:56:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 08:58:00 +0000</lastBuildDate>
     <itunes:author>Science News</itunes:author>
     <itunes:summary>A daily morning science briefing for Ian, drawn from high-provenance free sources.</itunes:summary>
     <itunes:type>episodic</itunes:type>
@@ -23,6 +23,19 @@
     <itunes:owner>
       <itunes:name>Science News</itunes:name>
     </itunes:owner>
+    <item>
+      <title>Friday 1 Jan 2027 — Buried Amazon Breads, AI Paper Audits, El Niño from Orbit, Dow's Dioxane &amp; the PageRank Eigenvector</title>
+      <itunes:title>Friday 1 Jan 2027 — Buried Amazon Breads, AI Paper Audits, El Niño from Orbit, Dow's Dioxane &amp; the PageRank Eigenvector</itunes:title>
+      <description>Friday 1 January 2027. Five stories: 1. Amazon’s “indigenous breads,” thought to be a fungus, were actually bread (Ars Technica) https://arstechnica.com/science/2026/12/amazons-indigenous-breads-thought-to-be-a-fungus-were-actually-bread/; 2. Honest errors or fraud? AI audits of scientific papers raise host of questions (Science, via Hacker News) https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions; 3. The Global Impact of El Niño, as Shown in NASA Imagery (Yale Environment 360, via Hacker News) https://e360.yale.edu/digest/nasa-satellite-images-2026; 4. Dow quietly dumped record amount of likely cancer-causing toxin into Mississippi River (Floodlight, via Hacker News) https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/; 5. The $25,000,000,000 Eigenvector: The Linear Algebra Behind Google (Bryan and Leise, 2006, via Hacker News) https://www.rose-hulman.edu/~bryan/googleFinalVersionFixed.pdf.</description>
+      <content:encoded><![CDATA[<p>Friday 1 January 2027. Five stories from Ars Technica and research shared on Hacker News.</p><ol><li><a href="https://arstechnica.com/science/2026/12/amazons-indigenous-breads-thought-to-be-a-fungus-were-actually-bread/">Amazon’s “indigenous breads,” thought to be a fungus, were actually bread</a> (Ars Technica)</li><li><a href="https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions">Honest errors or fraud? AI audits of scientific papers raise host of questions</a> (Science, via Hacker News)</li><li><a href="https://e360.yale.edu/digest/nasa-satellite-images-2026">The Global Impact of El Niño, as Shown in NASA Imagery</a> (Yale Environment 360, via Hacker News)</li><li><a href="https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/">Dow quietly dumped record amount of likely cancer-causing toxin into Mississippi River</a> (Floodlight, via Hacker News)</li><li><a href="https://www.rose-hulman.edu/~bryan/googleFinalVersionFixed.pdf">The $25,000,000,000 Eigenvector: The Linear Algebra Behind Google</a> (Bryan and Leise, 2006, via Hacker News)</li></ol>]]></content:encoded>
+      <itunes:summary>Friday 1 January 2027. Five stories: 1. Amazon’s “indigenous breads,” thought to be a fungus, were actually bread (Ars Technica) https://arstechnica.com/science/2026/12/amazons-indigenous-breads-thought-to-be-a-fungus-were-actually-bread/; 2. Honest errors or fraud? AI audits of scientific papers raise host of questions (Science, via Hacker News) https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions; 3. The Global Impact of El Niño, as Shown in NASA Imagery (Yale Environment 360, via Hacker News) https://e360.yale.edu/digest/nasa-satellite-images-2026; 4. Dow quietly dumped record amount of likely cancer-causing toxin into Mississippi River (Floodlight, via Hacker News) https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/; 5. The $25,000,000,000 Eigenvector: The Linear Algebra Behind Google (Bryan and Leise, 2006, via Hacker News) https://www.rose-hulman.edu/~bryan/googleFinalVersionFixed.pdf.</itunes:summary>
+      <enclosure url="https://12ian34.github.io/science-briefing-feed/p/c943d3ca4460/episodes/2027-01-01.mp3" length="9210609" type="audio/mpeg"/>
+      <guid isPermaLink="false">ians-science-briefing-2027-01-01</guid>
+      <pubDate>Fri, 01 Jan 2027 08:58:00 +0000</pubDate>
+      <itunes:duration>9:36</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Thursday 31 Dec 2026 — The Spinal Tap Curse, Fossils of 2026, Four Science Policies &amp; AI-Proved Compilers</title>
       <itunes:title>Thursday 31 Dec 2026 — The Spinal Tap Curse, Fossils of 2026, Four Science Policies &amp; AI-Proved Compilers</itunes:title>
