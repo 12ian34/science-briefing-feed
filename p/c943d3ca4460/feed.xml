@@ -7,7 +7,7 @@
     <description>A daily morning science briefing for Ian, drawn from high-provenance free sources: Quanta Magazine, Nature Briefing, Science News, Works in Progress, Undark and Asterisk.</description>
     <language>en-gb</language>
     <copyright>Personal briefing</copyright>
-    <lastBuildDate>Fri, 01 Jan 2027 08:58:00 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 08:55:00 +0000</lastBuildDate>
     <itunes:author>Science News</itunes:author>
     <itunes:summary>A daily morning science briefing for Ian, drawn from high-provenance free sources.</itunes:summary>
     <itunes:type>episodic</itunes:type>
@@ -23,6 +23,19 @@
     <itunes:owner>
       <itunes:name>Science News</itunes:name>
     </itunes:owner>
+    <item>
+      <title>Saturday 2 Jan 2027 — Soap-Film Quantum Waves, Bacteria That Reset Cell Clocks, the Chunkiest Jurassic Squid, the NSA's Queens of Code &amp; an 18 KiB Voice Detector</title>
+      <itunes:title>Saturday 2 Jan 2027 — Soap-Film Quantum Waves, Bacteria That Reset Cell Clocks, the Chunkiest Jurassic Squid, the NSA's Queens of Code &amp; an 18 KiB Voice Detector</itunes:title>
+      <description>Saturday 2 January 2027. Five stories: 1. Exotic quantum vortexes can be modeled with soap bubbles (Ars Technica) https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles/; 2. Bacterial debris can reset cells’ internal clocks (Ars Technica) https://arstechnica.com/science/2027/01/bacterial-debris-can-reset-cells-internal-clocks/; 3. Strange prehistoric squid was the chunkiest of its kind (Ars Technica) https://arstechnica.com/science/2027/01/strange-prehistoric-squid-was-the-chonkiest-of-its-kind/; 4. Meet the NSA’s top secret hidden figures: the Queens of Code (Ars Technica) https://arstechnica.com/science/2027/01/meet-the-nsas-top-secret-hidden-figures-the-queens-of-code/; 5. code-vad: Explainable Pure-Code Streaming Voice Activity Detection in 18 KiB of C99 (arXiv, via Hacker News) https://arxiv.org/abs/2612.49265.</description>
+      <content:encoded><![CDATA[<p>Saturday 2 January 2027. Five stories from Ars Technica and research shared on Hacker News.</p><ol><li><a href="https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles/">Exotic quantum vortexes can be modeled with soap bubbles</a> (Ars Technica)</li><li><a href="https://arstechnica.com/science/2027/01/bacterial-debris-can-reset-cells-internal-clocks/">Bacterial debris can reset cells’ internal clocks</a> (Ars Technica)</li><li><a href="https://arstechnica.com/science/2027/01/strange-prehistoric-squid-was-the-chonkiest-of-its-kind/">Strange prehistoric squid was the chunkiest of its kind</a> (Ars Technica)</li><li><a href="https://arstechnica.com/science/2027/01/meet-the-nsas-top-secret-hidden-figures-the-queens-of-code/">Meet the NSA’s top secret hidden figures: the Queens of Code</a> (Ars Technica)</li><li><a href="https://arxiv.org/abs/2612.49265">code-vad: Explainable Pure-Code Streaming Voice Activity Detection in 18 KiB of C99</a> (arXiv, via Hacker News)</li></ol>]]></content:encoded>
+      <itunes:summary>Saturday 2 January 2027. Five stories: 1. Exotic quantum vortexes can be modeled with soap bubbles (Ars Technica) https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles/; 2. Bacterial debris can reset cells’ internal clocks (Ars Technica) https://arstechnica.com/science/2027/01/bacterial-debris-can-reset-cells-internal-clocks/; 3. Strange prehistoric squid was the chunkiest of its kind (Ars Technica) https://arstechnica.com/science/2027/01/strange-prehistoric-squid-was-the-chonkiest-of-its-kind/; 4. Meet the NSA’s top secret hidden figures: the Queens of Code (Ars Technica) https://arstechnica.com/science/2027/01/meet-the-nsas-top-secret-hidden-figures-the-queens-of-code/; 5. code-vad: Explainable Pure-Code Streaming Voice Activity Detection in 18 KiB of C99 (arXiv, via Hacker News) https://arxiv.org/abs/2612.49265.</itunes:summary>
+      <enclosure url="https://12ian34.github.io/science-briefing-feed/p/c943d3ca4460/episodes/2027-01-02.mp3" length="10033571" type="audio/mpeg"/>
+      <guid isPermaLink="false">ians-science-briefing-2027-01-02</guid>
+      <pubDate>Sat, 02 Jan 2027 08:55:00 +0000</pubDate>
+      <itunes:duration>10:27</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Friday 1 Jan 2027 — Buried Amazon Breads, AI Paper Audits, El Niño from Orbit, Dow's Dioxane &amp; the PageRank Eigenvector</title>
       <itunes:title>Friday 1 Jan 2027 — Buried Amazon Breads, AI Paper Audits, El Niño from Orbit, Dow's Dioxane &amp; the PageRank Eigenvector</itunes:title>
